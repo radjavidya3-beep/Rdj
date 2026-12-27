@@ -1,2 +1,2 @@
 # Rdj
-Boti
+Bot
